@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+/agent/
+/lesson-backup.zip
+*.db-*
+/store-ops-submission.zip

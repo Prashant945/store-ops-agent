@@ -12,5 +12,6 @@ dist/
 
 /agent/
 /lesson-backup.zip
+/INTERVIEW.md
 *.db-*
 /store-ops-submission.zip

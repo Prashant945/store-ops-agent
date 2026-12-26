@@ -1,6 +1,6 @@
 # Store operations agent
 
-A manager asks why revenue fell. The agent measures the decline, proposes changes and waits for a reviewer. Try the [interview exercises](INTERVIEW.md) after running the demo. The original starter documentation follows below.
+A manager asks why revenue fell. The agent measures the decline, proposes changes and waits for a reviewer. The [original starter kit documentation](#store-operations-starter-kit) follows the agent walkthrough.
 
 ## Quick start
 
